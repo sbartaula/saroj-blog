@@ -40,6 +40,12 @@ export default async function sitemap() {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/privacy`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.2,
+    },
+    {
       url: `${BASE_URL}/blogs`,
       lastModified: new Date(),
       changeFrequency: "daily",
